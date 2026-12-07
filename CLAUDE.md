@@ -313,6 +313,15 @@ Schema completo de cada coluna: ver `docs/ESTRUTURA_DE_DADOS.md`.
     `edicoes.csv` atualizado: campeão Brasil, vice Qatar, 3º França, 4º Austrália.
     - **Pendência de precisão:** 4 jogos decididos na prorrogação (marcados "(PR)") só tiveram o placar final informado, sem o split tempo normal/prorrogação: Espanha 1x0 Inglaterra e Austrália 2x0 Japão (oitavas), Qatar 2x1 Nova Zelândia e Coreia do Sul 1x2 Brasil (quartas).
 - `ranking_historico.csv` recalculado para `ano_referencia=2009`, acumulando 1990-2008 (1216 jogos). Topo: **Alemanha (262 pts)**, Itália (221), **Brasil (220, subiu para o 3º com o 5º título)**, França (217), Espanha (214), Inglaterra (213), Holanda (205), Uruguai (199).
+- **Copa de 2009: potes e grupos definidos.** Sede China (seleção nova, sem histórico), campeão anterior Brasil. Pote 1 completado pelas 6 maiores pontuações do ranking acumulado (1990-2008) entre as 30 seleções da lista.
+  - Pote 1: China, Brasil, Alemanha (262), Itália (221), França (217), Espanha (214), Inglaterra (213), Holanda (205).
+  - Pote 2: Uruguai (199), Austrália (160), Argentina (154), Nova Zelândia (127), Portugal (126), México (115), Japão (59), Estados Unidos (49).
+  - Pote 3: Gana (44), Coreia do Sul (42), Colômbia (41), Nigéria (35), Argélia (29), Suíça (29), Camarões (27), Qatar (21).
+  - Pote 4: Rússia (21), Arábia Saudita (11), Chile (11), São Vicente e Granadinas (2), Ucrânia (1), Gabão (0), Libéria (0), Venezuela (0) — Qatar e Rússia empatados em 21 pts, Qatar ficou no pote 3 por critério alfabético normalizado (Q antes de R).
+  - Grupos sorteados com `random.seed(2009)`, China travada no Grupo A. Resultado em `data/grupos.csv`:
+    A: China/Japão/Camarões/Arábia Saudita · B: Holanda/Estados Unidos/Qatar/Gabão · C: Brasil/Nova Zelândia/Colômbia/Chile · D: França/Uruguai/Gana/Rússia · E: Alemanha/Portugal/Argélia/São Vicente e Granadinas · F: Espanha/Argentina/Coreia do Sul/Libéria · G: Inglaterra/Austrália/Suíça/Ucrânia · H: Itália/México/Nigéria/Venezuela.
+  - 1 seleção nova adicionada a `selecoes.csv`: Gabão.
+  - Jogos de 2009 ainda não disputados/registrados em `jogos.csv`.
 
 ## Como adicionar dados
 
