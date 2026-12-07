@@ -302,7 +302,17 @@ Schema completo de cada coluna: ver `docs/ESTRUTURA_DE_DADOS.md`.
   - Grupos sorteados com `random.seed(2008)`, Qatar travado no Grupo A. Resultado em `data/grupos.csv`:
     A: Qatar/México/Polônia/Barbados · B: Itália/Portugal/Irã/País de Gales · C: Holanda/Uruguai/Gana/Venezuela · D: França/Nova Zelândia/Nigéria/Fiji · E: Espanha/Estados Unidos/Coreia do Sul/Somália · F: Inglaterra/Argentina/Costa do Marfim/Togo · G: Brasil/Austrália/Camarões/São Vicente e Granadinas · H: Alemanha/Japão/Rússia/Israel.
   - 5 seleções novas adicionadas a `selecoes.csv`: País de Gales, Israel, Venezuela, Barbados, São Vicente e Granadinas.
-  - Jogos de 2008 ainda não disputados/registrados em `jogos.csv`.
+  - **Fase de grupos de 2008 completa** (48 jogos). Nenhum grupo precisou de confronto direto ou ranking histórico — todos resolvidos por pontos + saldo de gols.
+    Classificação: A: Qatar(7)/Polônia(6) · B: Portugal(9)/Itália(4) · C: Holanda(7)/Uruguai(6) · D: França(7)/Nova Zelândia(6) · E: Espanha(7)/Coreia do Sul(4) · F: Argentina(7)/Inglaterra(5) · G: Austrália(7)/Brasil(5) · H: Alemanha(7)/Japão(5).
+    - Zebra: **Qatar, seleção sem nenhum histórico, 1º no próprio grupo (A)**, na frente da Polônia (pote 3).
+  - **Copa de 2008 completa (64/64 jogos).** Oitavas (Lado A): Qatar 1(7)x1(6) Itália (pênaltis), Holanda 0x1 Nova Zelândia, Espanha 1x0 Inglaterra (PR), Austrália 2x0 Japão (PR) · (Lado B): Portugal 1x0 Polônia, França 3x0 Uruguai, Argentina 1(5)x1(6) Coreia do Sul (pênaltis), Alemanha 1(4)x1(5) Brasil (pênaltis).
+    Quartas: Qatar 2x1 Nova Zelândia (PR), Espanha 0x2 Austrália (Lado A) · Portugal 1x3 França, Coreia do Sul 1x2 Brasil (PR) (Lado B).
+    Semifinal: Qatar 1(6)x1(5) Austrália (pênaltis) · França 1x2 Brasil.
+    Terceiro lugar: França 1x0 Austrália.
+    **Final: Qatar 2x3 Brasil — Brasil conquista o 5º título (1990, 1994, 1996, 1998, 2008), mas o grande destaque é o anfitrião Qatar chegando à final sem absolutamente nenhum histórico anterior na Copa.**
+    `edicoes.csv` atualizado: campeão Brasil, vice Qatar, 3º França, 4º Austrália.
+    - **Pendência de precisão:** 4 jogos decididos na prorrogação (marcados "(PR)") só tiveram o placar final informado, sem o split tempo normal/prorrogação: Espanha 1x0 Inglaterra e Austrália 2x0 Japão (oitavas), Qatar 2x1 Nova Zelândia e Coreia do Sul 1x2 Brasil (quartas).
+- `ranking_historico.csv` recalculado para `ano_referencia=2009`, acumulando 1990-2008 (1216 jogos). Topo: **Alemanha (262 pts)**, Itália (221), **Brasil (220, subiu para o 3º com o 5º título)**, França (217), Espanha (214), Inglaterra (213), Holanda (205), Uruguai (199).
 
 ## Como adicionar dados
 
