@@ -321,7 +321,17 @@ Schema completo de cada coluna: ver `docs/ESTRUTURA_DE_DADOS.md`.
   - Grupos sorteados com `random.seed(2009)`, China travada no Grupo A. Resultado em `data/grupos.csv`:
     A: China/Japão/Camarões/Arábia Saudita · B: Holanda/Estados Unidos/Qatar/Gabão · C: Brasil/Nova Zelândia/Colômbia/Chile · D: França/Uruguai/Gana/Rússia · E: Alemanha/Portugal/Argélia/São Vicente e Granadinas · F: Espanha/Argentina/Coreia do Sul/Libéria · G: Inglaterra/Austrália/Suíça/Ucrânia · H: Itália/México/Nigéria/Venezuela.
   - 1 seleção nova adicionada a `selecoes.csv`: Gabão.
-  - Jogos de 2009 ainda não disputados/registrados em `jogos.csv`.
+  - **Fase de grupos de 2009 completa** (48 jogos). Nenhum grupo precisou de confronto direto ou ranking histórico — todos resolvidos por pontos + saldo de gols.
+    Classificação: A: Japão(7)/China(5) · B: Holanda(7)/Qatar(6) · C: Nova Zelândia(7)/Brasil(6) · D: Gana(9)/França(4) · E: Portugal(7)/Alemanha(6) · F: Espanha(7)/Argentina(5) · G: Austrália(7)/Inglaterra(6) · H: Itália(9)/México(6).
+    - Zebras: **Gana 1º sobre a França no Grupo D** · **Brasil só 2º no Grupo C**, atrás da Nova Zelândia.
+  - **Copa de 2009 completa (64/64 jogos).** Oitavas (Lado A): Japão 1x0 Qatar, Nova Zelândia 2x0 França, Portugal 2x1 Argentina (PR), Austrália 1x0 México · (Lado B): Holanda 1(4)x1(2) China (pênaltis), Gana 2x1 Brasil (PR), Espanha 1x0 Alemanha, Itália 1x0 Inglaterra.
+    Quartas: Japão 2x0 Nova Zelândia (PR), Portugal 1x0 Austrália (Lado A) · Holanda 0x1 Gana, Espanha 2x1 Itália (Lado B).
+    Semifinal: Japão 1(4)x1(5) Portugal (pênaltis) · Gana 0x2 Espanha.
+    Terceiro lugar: Japão 2x1 Gana (PR).
+    **Final: Espanha 1x0 Portugal (prorrogação) — Espanha conquista o 3º título (2004, 2007, 2009), e Portugal chega à 3ª final em 5 edições (campeã em 2005, vice em 2007 e agora 2009).**
+    `edicoes.csv` atualizado: campeão Espanha, vice Portugal, 3º Japão, 4º Gana.
+    - **Pendência de precisão:** 5 jogos decididos na prorrogação (marcados "(PR)") só tiveram o placar final informado, sem o split tempo normal/prorrogação: Portugal 2x1 Argentina e Gana 2x1 Brasil (oitavas), Japão 2x0 Nova Zelândia (quartas), Japão 2x1 Gana (3º lugar) e a final Espanha 1x0 Portugal.
+- `ranking_historico.csv` recalculado para `ano_referencia=2010`, acumulando 1990-2009 (1280 jogos). Topo: **Alemanha (268 pts)**, **Espanha (233, subiu para o 2º com o 3º título)**, Itália (233, empatada), Brasil (226), França (221), Inglaterra (219), Holanda (213), Uruguai (202).
 
 ## Como adicionar dados
 
