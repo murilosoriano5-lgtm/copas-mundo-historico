@@ -79,3 +79,38 @@ O ranking é recalculado a partir de `data/jogos.csv` sempre que uma nova ediç�
 **Cuidado técnico — acentos na ordenação alfabética:** comparação padrão de strings em Python ordena letras acentuadas maiúsculas (Á, É, Í, Ó, Ú, Ã, Õ, Ç...) DEPOIS de Z, não junto com a letra sem acento. Isso fez "África do Sul" e "Áustria" caírem no fim da lista por engano no cálculo dos potes de 1992. Sempre normalizar acentos antes de ordenar (ex: `unicodedata.normalize('NFKD', s).encode('ascii','ignore')`) para obter ordem alfabética real.
 
 **Seleções sem histórico (nunca disputaram a Copa fictícia):** entram no ranking com 0 pontos, concorrendo normalmente pelos potes 3/4.
+
+## Mudança de formato a partir da Copa de 2010: 64 seleções, 16 grupos
+
+A partir da edição de 2010 (inclusive), o torneio passa a ter:
+
+- **64 seleções** por edição (antes eram 32).
+- **16 grupos** (A a P) de **4 seleções** cada.
+- **Pote 1 agora tem 4 vagas travadas**: sede + campeão + vice-campeão + 3º lugar da edição anterior (antes eram só sede + campeão). As demais 12 vagas do pote 1, e todas as vagas dos potes 2/3/4, continuam por pontuação no ranking histórico acumulado (16 cada um, total 4×16=64).
+- Sorteio dos grupos: mesma lógica (1 seleção de cada pote por grupo, sede sempre no Grupo A), só que agora com 4 potes de 16.
+
+### Fase de grupos → mata-mata (32 avançam, dobro do formato anterior)
+
+Os 2 primeiros colocados de cada um dos 16 grupos avançam (32 classificados) para uma **rodada de 32** (nova fase, antes das oitavas).
+
+**Chaveamento cruzado** — mesmo padrão do formato de 32 seleções, duplicado:
+
+| Colocação | Grupos | Lado do chaveamento |
+|---|---|---|
+| 1º lugar | A, C, E, G, I, K, M, O (ímpares) | **Lado A** |
+| 1º lugar | B, D, F, H, J, L, N, P (pares) | **Lado B** |
+| 2º lugar | A, C, E, G, I, K, M, O (ímpares) | **Lado B** (cruza) |
+| 2º lugar | B, D, F, H, J, L, N, P (pares) | **Lado A** (cruza) |
+
+Cada lado fica com 16 seleções.
+
+**Confrontos da rodada de 32** (dentro de cada lado, mesmo padrão clássico 1º de um grupo x 2º de outro, estendido):
+
+**Lado A:** 1A x 2B · 1C x 2D · 1E x 2F · 1G x 2H · 1I x 2J · 1K x 2L · 1M x 2N · 1O x 2P (8 jogos)
+**Lado B:** 1B x 2A · 1D x 2C · 1F x 2E · 1H x 2G · 1J x 2I · 1L x 2K · 1N x 2M · 1P x 2O (8 jogos)
+
+Os 16 vencedores da rodada de 32 (8 por lado) seguem para as **oitavas de final** dentro do mesmo lado, depois quartas, semifinal, e os dois finalistas (um de cada lado) na final — mesma lógica de "nunca reencontrar o par do próprio grupo antes da final" do formato anterior, só que com uma fase extra no início.
+
+### Resumo de jogos por edição (a partir de 2010)
+
+96 jogos de grupos (16 grupos × 6) + 32 mata-mata (16 rodada-de-32 + 8 oitavas + 4 quartas + 2 semis + 1 terceiro lugar + 1 final) = **128 jogos por edição**.
